@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Incredible India Bike Travel" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Western Ghats Loop</name>
+    <trkseg>
+      <trkpt lat="12.9716" lon="77.5946"><name>Bangalore</name></trkpt>
+      <trkpt lat="13.0070" lon="76.0963"><name>Hassan</name></trkpt>
+      <trkpt lat="13.3161" lon="75.7720"><name>Chikmagalur</name></trkpt>
+      <trkpt lat="13.4167" lon="75.2500"><name>Sringeri</name></trkpt>
+      <trkpt lat="13.5022" lon="75.0919"><name>Agumbe</name></trkpt>
+      <trkpt lat="13.9299" lon="75.5681"><name>Shimoga</name></trkpt>
+      <trkpt lat="12.9716" lon="77.5946"><name>Bangalore</name></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
